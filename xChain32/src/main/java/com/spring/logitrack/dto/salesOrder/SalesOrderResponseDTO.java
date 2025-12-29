@@ -16,5 +16,8 @@ public class SalesOrderResponseDTO {
     private String warehouseName;
     private OrderStatus status;
     private LocalDateTime createdAt;
+    private LocalDateTime reservedAt;
+    private LocalDateTime plannedDate;
+    private String planningNote;
     private List<SalesOrderLineResponseDTO> lines;
 }

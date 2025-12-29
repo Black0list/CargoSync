@@ -1,5 +1,7 @@
 package com.spring.logitrack.service;
 
+import com.spring.logitrack.util.DateUtils;
+
 import com.spring.logitrack.dto.order.OrderCreateDTO;
 import com.spring.logitrack.dto.inventoryMovement.InventoryMovementCreateDTO;
 import com.spring.logitrack.dto.salesOrder.SalesOrderCreateDTO;
@@ -13,6 +15,8 @@ import com.spring.logitrack.entity.enums.OrderStatus;
 import com.spring.logitrack.mapper.SalesOrderMapper;
 import com.spring.logitrack.repository.*;
 import jakarta.persistence.EntityNotFoundException;
+import java.time.LocalTime;
+import java.time.LocalDateTime;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.stereotype.Service;
@@ -36,11 +40,12 @@ public class SalesOrderService {
     private final BackorderService backorderService;
     private final SalesOrderRepository salesOrderRepo;
     private final InventoryRepository inventoryRepo;
+    private final BackorderRepository backorderRepository;
 
     @Autowired
     public SalesOrderService(SalesOrderRepository orderRepo, UserRepository userRepo,
                              WarehouseRepository warehouseRepo, ProductRepository productRepo,
-                             SalesOrderMapper mapper, InventoryRepository inventoryRepository, InventoryService inventoryService , InventoryMovementService inventoryMovementService, BackorderService backorderService, InventoryRepository inventoryRepo, SalesOrderRepository salesOrderRepo) {
+                             SalesOrderMapper mapper, InventoryRepository inventoryRepository, InventoryService inventoryService , InventoryMovementService inventoryMovementService, BackorderService backorderService, InventoryRepository inventoryRepo, SalesOrderRepository salesOrderRepo, BackorderRepository backorderRepository) {
         this.orderRepo = orderRepo;
         this.userRepo = userRepo;
         this.warehouseRepo = warehouseRepo;
@@ -52,6 +57,7 @@ public class SalesOrderService {
         this.backorderService = backorderService;
         this.salesOrderRepo = salesOrderRepo;
         this.inventoryRepo = inventoryRepo;
+        this.backorderRepository = backorderRepository;
     }
 
     public List<SalesOrderResponseDTO> list() {
@@ -81,6 +87,13 @@ public class SalesOrderService {
                 .zip(dto.getZip())
                 .status(OrderStatus.CREATED)
                 .build();
+
+        // Cut-off Logic
+        if (LocalTime.now().isAfter(LocalTime.of(15, 0))) {
+            LocalDateTime nextBusinessDay = DateUtils.getNextBusinessDay(order.getCreatedAt());
+            order.setPlannedDate(nextBusinessDay);
+            order.setPlanningNote("Planned for next business day due to 15:00 cut-off");
+        }
 
         List<String> warnings = new ArrayList<>();
 
@@ -184,6 +197,7 @@ public class SalesOrderService {
             inventoryRepository.save(inventory);
         }
 
+        order.setReservedAt(LocalDateTime.now());
         SalesOrder saved = orderRepo.save(order);
         return mapper.toResponse(mapper.toResponse(saved), warnings);
     }
@@ -327,6 +341,29 @@ public class SalesOrderService {
         response.setWarnings(warnings);
 
         return response;
+    }
+
+    @Transactional
+    public void releaseExpiredReservations() {
+        LocalDateTime expirationThreshold = LocalDateTime.now().minusHours(24);
+        List<SalesOrder> expiredOrders = orderRepo.findByStatusInAndReservedAtBefore(
+                List.of(OrderStatus.RESERVED, OrderStatus.BACKORDER),
+                expirationThreshold
+        );
+
+        for (SalesOrder order : expiredOrders) {
+            cancelWhileReserve(order);
+            
+            // If it was a backorder, delete the backorder entries
+            List<Backorder> backorders = backorderRepository.findBySalesOrder_Id(order.getId());
+            if (!backorders.isEmpty()) {
+                backorderRepository.deleteAll(backorders);
+            }
+
+            order.setStatus(OrderStatus.CREATED);
+            order.setReservedAt(null);
+            orderRepo.save(order);
+        }
     }
 
 }
