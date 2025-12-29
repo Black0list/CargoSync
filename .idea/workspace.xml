@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="a8125cbe-59ac-49c9-a267-278fd338328b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/xChain32/logstash.conf" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/xChain32/src/main/resources/logback-spring.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/xChain32.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/docker-compose.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/config/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/AuthController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/BackorderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/BackorderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/InventoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/InventoryController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ProductController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ProductController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/PurchaseOrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/PurchaseOrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SalesOrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SalesOrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ShipmentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ShipmentController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SimpleOrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SimpleOrderController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SupplierController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SupplierController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/UserController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/WarehouseController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/WarehouseController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/dto/product/ProductResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/dto/product/ProductResponseDTO.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/service/ProductService.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/service/ProductService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/LogitrackApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/LogitrackApplicationTests.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/controller/AuthControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/controller/AuthControllerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/xChain32/src/test/resources/application-test.properties" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/test/resources/application-test.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <projects_view>
+          <tree_state>
+            <expand />
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Interface" />
+        <option value="Exception" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$/.." value="SituationTest" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Black0list&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Black0list/CargoSync.git&quot;,
+    &quot;accountId&quot;: &quot;8b5e5190-bd3c-4406-bf1f-495e0c0e9a0c&quot;
+  }
+}</component>
+  <component name="KubernetesApiPersistence">{}</component>
+  <component name="KubernetesApiProvider">{
+  &quot;isMigrated&quot;: true
+}</component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="workOffline" value="true" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 3
+}</component>
+  <component name="ProjectId" id="34e8ZUArAkvLUJy4lBGinbNMjkd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.logitrack [clean,compile,-U].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,compile].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,install,-U].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,install].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,package].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,rify].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,test].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean,verify].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [clean].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [test,-Dtest=S3ServiceTest].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [test...].executor&quot;: &quot;Run&quot;,
+    &quot;Maven.logitrack [test].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;Spring Boot.LogitrackApplication.executor&quot;: &quot;Run&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1&quot;: &quot;true&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;feature/SpringSecurity&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/cheat/Documents/Projects/IntellijPr/xChain32&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RebelAgentSelection">
+    <selection>jr</selection>
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\cheat\Documents\Projects\IntellijPr\LogiTrack\logitrack\src\main\java" />
+      <recent name="C:\Users\cheat\Documents\Projects\IntellijPr\LogiTrack\logitrack\src\main\java\com\spring\logitrack\controller" />
+      <recent name="C:\Users\cheat\Documents\Projects\IntellijPr\LogiTrack\logitrack\src\main\java\com\spring\logitrack" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.spring.logitrack.controller" />
+      <recent name="com.spring.logitrack.service" />
+      <recent name="com.spring.logitrack" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="mvn clean" />
+      <command value="mvn clean compile -U" />
+      <command value="mvn clean install -U " />
+      <command value="mvn test -Dtest=InventoryServiceTest" />
+      <command value="mvn test -Dtest=InventoryMovementServiceTest" />
+      <command value="mvn test -Dtest=BackOrderServiceTest" />
+      <command value="mvn test -Dtest=ShipmentServiceTest" />
+      <command value="mvn test -Dtest=SalesOrderServiceTest" />
+      <command value="mvn test" />
+      <command value="mvn clean test" />
+      <command value="mvn test -Dtest=S3ServiceTest" />
+      <command value="mvn test -Dtest=SimpleOrderServiceTest" />
+      <command value="mvn clean compile" />
+      <command value="mvn test -Dtest=SupplierServiceTest" />
+      <command value="mvn test -Dtest=BackorderControllerTest" />
+      <command value="mvn test -Dtest=AuthControllerTest" />
+      <command value="mvn test -Dtest=ShipmentControllerTest" />
+      <command value="mvn test -Dtest=ProductControllerTest" />
+      <command value="mvn test -Dtest=PurchaseOrderControllerTest" />
+      <command value="mvn test -Dtest=SalesOrderControllerTest" />
+      <command value="mvn test -Dtest=SimpleOrderControllerTest" />
+      <command value="mvn test -Dtest=SupplierControllerTest" />
+      <command value="mvn test -Dtest=UserControllerTest" />
+      <command value="mvn test -Dtest=WarehouseControllerTest" />
+      <command value="mvn test -Dtest=PurchaseOrderServiceTest" />
+      <command value="mvn clean verify " />
+      <command value="mvn clean install" />
+      <command value="mvn clean rify " />
+      <command value="mvn clean package" />
+    </option>
+  </component>
+  <component name="RunManager">
+    <configuration name="LogitrackApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="logitrack" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.spring.logitrack.LogitrackApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="a8125cbe-59ac-49c9-a267-278fd338328b" name="Changes" comment="" />
+      <created>1761562735497</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1761562735497</updated>
+      <workItem from="1761562736476" duration="2553000" />
+      <workItem from="1761570462178" duration="3839000" />
+      <workItem from="1761580371967" duration="131000" />
+      <workItem from="1761586568559" duration="7000" />
+      <workItem from="1761644992666" duration="4159000" />
+      <workItem from="1761655121919" duration="42678000" />
+      <workItem from="1761909663421" duration="8067000" />
+      <workItem from="1762155166688" duration="89227000" />
+      <workItem from="1762615198662" duration="9252000" />
+      <workItem from="1762695464891" duration="13373000" />
+      <workItem from="1762760227874" duration="523000" />
+      <workItem from="1762760777079" duration="283000" />
+      <workItem from="1762761137014" duration="3351000" />
+      <workItem from="1762764545354" duration="29185000" />
+      <workItem from="1762873295293" duration="11800000" />
+      <workItem from="1762950966580" duration="19441000" />
+      <workItem from="1763037232981" duration="24091000" />
+      <workItem from="1763128672695" duration="3770000" />
+      <workItem from="1763135198400" duration="299000" />
+      <workItem from="1763300038561" duration="638000" />
+      <workItem from="1763365157511" duration="5353000" />
+      <workItem from="1763382920068" duration="9403000" />
+      <workItem from="1763540282457" duration="8186000" />
+      <workItem from="1763555074096" duration="14466000" />
+      <workItem from="1763723850102" duration="704000" />
+      <workItem from="1763724602395" duration="823000" />
+      <workItem from="1763733728963" duration="3682000" />
+      <workItem from="1763969749384" duration="50000" />
+      <workItem from="1763971038624" duration="21000" />
+      <workItem from="1765879974518" duration="2786000" />
+      <workItem from="1765958149815" duration="1403000" />
+      <workItem from="1766652659459" duration="19000" />
+      <workItem from="1766652960850" duration="58000" />
+      <workItem from="1766653040738" duration="123000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
+  </component>
+</project>

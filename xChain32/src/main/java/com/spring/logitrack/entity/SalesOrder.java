@@ -64,6 +64,15 @@ public class SalesOrder {
     @OneToOne(mappedBy = "salesOrder", cascade = CascadeType.ALL, orphanRemoval = true)
     private Shipment shipment;
 
+    @Column(name = "reserved_at")
+    private LocalDateTime reservedAt;
+
+    @Column(name = "planned_date")
+    private LocalDateTime plannedDate;
+
+    @Column(name = "planning_note")
+    private String planningNote;
+
     @Override
     public String toString() {
         return "SalesOrder{" +
