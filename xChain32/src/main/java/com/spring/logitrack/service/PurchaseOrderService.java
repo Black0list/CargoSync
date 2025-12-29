@@ -13,8 +13,6 @@ import jakarta.persistence.EntityNotFoundException;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
-
-import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Optional;
 
@@ -110,7 +108,7 @@ public class PurchaseOrderService {
 
 
     public PurchaseOrderResponseDTO createFromBackOrder(Long backorderId, Long supplierId) {
-        BackOrder backOrder = backorderRepo.findById(backorderId)
+        Backorder backOrder = backorderRepo.findById(backorderId)
                 .orElseThrow(() -> new EntityNotFoundException("BackOrder not found"));
         Supplier supplier = supplierRepo.findById(supplierId)
                 .orElseThrow(() -> new EntityNotFoundException("Supplier not found"));
@@ -148,7 +146,6 @@ public class PurchaseOrderService {
 
     @Transactional
     public PurchaseOrderResponseDTO updateStatus(Long id, String status) {
-        System.out.println("==========================================");
         PurchaseOrder order = poRepo.findById(id)
                 .orElseThrow(() -> new EntityNotFoundException("Purchase order not found"));
 
@@ -159,14 +156,14 @@ public class PurchaseOrderService {
             throw new IllegalArgumentException("Invalid status: " + status);
         }
 
-//        if (order.getStatus() == newStatus)
-//            throw new IllegalStateException("Purchase order already has status: " + newStatus);
-//
-//        if (order.getStatus().equals(POStatus.RECEIVED) && newStatus.equals(POStatus.APPROVED))
-//            throw new IllegalStateException("Can't revert status from RECEIVED to APPROVED");
+        if (order.getStatus() == newStatus)
+            throw new IllegalStateException("Purchase order already has status: " + newStatus);
+
+        if (order.getStatus().equals(POStatus.RECEIVED) && newStatus.equals(POStatus.APPROVED))
+            throw new IllegalStateException("Can't revert status from RECEIVED to APPROVED");
 
         if(newStatus == POStatus.RECEIVED){
-            if (order.getOrder().getClass().getSimpleName().equals("BackOrder")){
+            if (order.getOrder() instanceof Backorder) {
                 applyModificationsForBackOrder(order);
             } else {
                 applyModificationsForSimpleOrder(order);
@@ -182,7 +179,7 @@ public class PurchaseOrderService {
     }
 
     private void applyModificationsForBackOrder(PurchaseOrder order) {
-        BackOrder backOrder = (BackOrder) order.getOrder();
+        Backorder backOrder = (Backorder) order.getOrder();
         SalesOrder salesOrder = backOrder.getSalesOrder();
         Warehouse warehouse = salesOrder.getWarehouse();
         Product product = backOrder.getProduct();

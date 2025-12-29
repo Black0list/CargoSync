@@ -1,10 +1,8 @@
 package com.spring.logitrack;
 
 import org.junit.jupiter.api.Test;
-import org.springframework.boot.test.context.SpringBootTest;
 
-@SpringBootTest
-class LogitrackApplicationTests {
+class LogitrackApplicationTests extends AbstractIntegrationTest {
 
     @Test
     void contextLoads() {
