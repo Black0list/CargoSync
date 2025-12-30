@@ -17,6 +17,11 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
 
+import org.springframework.security.oauth2.server.resource.web.BearerTokenResolver;
+import org.springframework.security.oauth2.server.resource.web.DefaultBearerTokenResolver;
+import jakarta.servlet.http.HttpServletRequest;
+import org.springframework.security.core.context.SecurityContextHolder;
+
 @Configuration
 @EnableWebSecurity
 @EnableMethodSecurity
@@ -24,8 +29,7 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 public class SecurityConfig {
 
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
-    private final UserDetailsService userDetailsService;
-    private final PasswordEncoder passwordEncoder;
+    private final com.spring.logitrack.security.KeycloakJwtAuthenticationConverter keycloakJwtAuthenticationConverter;
 
     @Bean
     public AuthenticationManager authenticationManager(AuthenticationConfiguration authenticationConfiguration) throws Exception {
@@ -82,6 +86,23 @@ public class SecurityConfig {
 
                         // ANYTHING ELSE → authenticated
                         .anyRequest().authenticated()
+                )
+                .oauth2ResourceServer(oauth2 -> oauth2
+                        .jwt(jwt -> jwt.jwtAuthenticationConverter(keycloakJwtAuthenticationConverter))
+                        .bearerTokenResolver(new BearerTokenResolver() {
+                            private final DefaultBearerTokenResolver defaultResolver = new DefaultBearerTokenResolver();
+                            @Override
+                            public String resolve(HttpServletRequest request) {
+                                if (SecurityContextHolder.getContext().getAuthentication() != null &&
+                                    SecurityContextHolder.getContext().getAuthentication().isAuthenticated()) {
+                                    System.out.println("⏭️ Resource Server - Skipping resolver, already authenticated");
+                                    return null;
+                                }
+                                String token = defaultResolver.resolve(request);
+                                System.out.println("🔍 Resource Server - Resolved token: " + (token != null));
+                                return token;
+                            }
+                        })
                 );
 
         http.addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);

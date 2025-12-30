@@ -1,0 +1,77 @@
+{
+    "realm": "logistics-realm",
+    "enabled": true,
+    "roles": {
+        "realm": [
+            {
+                "name": "ADMIN",
+                "description": "Administrator role"
+            },
+            {
+                "name": "WAREHOUSE_MANAGER",
+                "description": "Warehouse Manager role"
+            },
+            {
+                "name": "CLIENT",
+                "description": "Client role"
+            }
+        ]
+    },
+    "groups": [
+        {
+            "name": "admins",
+            "realmRoles": [
+                "ADMIN"
+            ]
+        },
+        {
+            "name": "warehouse-managers",
+            "realmRoles": [
+                "WAREHOUSE_MANAGER"
+            ]
+        },
+        {
+            "name": "clients",
+            "realmRoles": [
+                "CLIENT"
+            ]
+        }
+    ],
+    "clients": [
+        {
+            "clientId": "logistics-frontend",
+            "enabled": true,
+            "publicClient": true,
+            "redirectUris": [
+                "*"
+            ],
+            "webOrigins": [
+                "*"
+            ],
+            "standardFlowEnabled": true,
+            "directAccessGrantsEnabled": true
+        },
+        {
+            "clientId": "logistics-api",
+            "enabled": true,
+            "bearerOnly": false,
+            "publicClient": false,
+            "secret": "logistics-api-secret",
+            "serviceAccountsEnabled": true,
+            "standardFlowEnabled": false,
+            "directAccessGrantsEnabled": false
+        }
+    ],
+    "identityProviders": [
+        {
+            "alias": "google",
+            "displayName": "Google",
+            "providerId": "google",
+            "enabled": true,
+            "config": {
+                "clientId": "YOUR_GOOGLE_CLIENT_ID",
+                "clientSecret": "YOUR_GOOGLE_CLIENT_SECRET"
+            }
+        }
+    ]
+}

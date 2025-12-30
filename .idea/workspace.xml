@@ -4,36 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="a8125cbe-59ac-49c9-a267-278fd338328b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/xChain32/logstash.conf" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/xChain32/src/main/resources/logback-spring.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/copilot.data.migration.agent.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/xChain32.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/docker-compose.yml" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/docker-compose.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/config/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/config/SecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/AuthController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/AuthController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/BackorderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/BackorderController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/InventoryController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/InventoryController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ProductController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ProductController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/PurchaseOrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/PurchaseOrderController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SalesOrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SalesOrderController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ShipmentController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/ShipmentController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SimpleOrderController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SimpleOrderController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SupplierController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/SupplierController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/UserController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/UserController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/WarehouseController.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/controller/WarehouseController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/dto/product/ProductResponseDTO.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/dto/product/ProductResponseDTO.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/service/ProductService.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/java/com/spring/logitrack/service/ProductService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/LogitrackApplicationTests.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/LogitrackApplicationTests.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/controller/AuthControllerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/test/java/com/spring/logitrack/controller/AuthControllerTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/xChain32/src/test/resources/application-test.properties" beforeDir="false" afterPath="$PROJECT_DIR$/xChain32/src/test/resources/application-test.properties" afterDir="false" />
-    </list>
+    <list default="true" id="a8125cbe-59ac-49c9-a267-278fd338328b" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -102,45 +73,45 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Maven.logitrack [clean,compile,-U].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,compile].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,install,-U].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,install].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,package].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,rify].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,test].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean,verify].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [clean].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [test,-Dtest=S3ServiceTest].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [test...].executor&quot;: &quot;Run&quot;,
-    &quot;Maven.logitrack [test].executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;Spring Boot.LogitrackApplication.executor&quot;: &quot;Run&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1&quot;: &quot;true&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;feature/SpringSecurity&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/cheat/Documents/Projects/IntellijPr/xChain32&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Maven.logitrack [clean,compile,-U].executor": "Run",
+    "Maven.logitrack [clean,compile].executor": "Run",
+    "Maven.logitrack [clean,install,-U].executor": "Run",
+    "Maven.logitrack [clean,install].executor": "Run",
+    "Maven.logitrack [clean,package].executor": "Run",
+    "Maven.logitrack [clean,rify].executor": "Run",
+    "Maven.logitrack [clean,test].executor": "Run",
+    "Maven.logitrack [clean,verify].executor": "Run",
+    "Maven.logitrack [clean].executor": "Run",
+    "Maven.logitrack [test,-Dtest=S3ServiceTest].executor": "Run",
+    "Maven.logitrack [test...].executor": "Run",
+    "Maven.logitrack [test].executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.LogitrackApplication.executor": "Run",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultAutoModeForALLUsers.v1": "true",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "feature/keycloak",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/cheat/Documents/Projects/IntellijPr/xChain32",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "preferences.pluginManager",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RebelAgentSelection">
     <selection>jr</selection>
   </component>

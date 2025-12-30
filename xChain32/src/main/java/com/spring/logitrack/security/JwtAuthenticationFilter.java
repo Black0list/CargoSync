@@ -28,7 +28,14 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
                                     HttpServletResponse response,
                                     FilterChain filterChain) throws ServletException, IOException {
 
+        if (SecurityContextHolder.getContext().getAuthentication() != null &&
+            SecurityContextHolder.getContext().getAuthentication().isAuthenticated()) {
+            filterChain.doFilter(request, response);
+            return;
+        }
+
         String token = getTokenFromRequest(request);
+        System.out.println("🔍 Custom JWT Filter - Token found: " + (token != null));
 
         if (StringUtils.hasText(token) && jwtTokenProvider.validateToken(token)) {
             String username = jwtTokenProvider.getUsername(token);
@@ -44,6 +51,9 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
             authenticationToken.setDetails(new WebAuthenticationDetailsSource().buildDetails(request));
 
             SecurityContextHolder.getContext().setAuthentication(authenticationToken);
+            System.out.println("✅ Custom JWT Filter - Authenticated user: " + username);
+        } else if (StringUtils.hasText(token)) {
+            System.out.println("❌ Custom JWT Filter - Invalid or expired token");
         }
 
         filterChain.doFilter(request, response);
