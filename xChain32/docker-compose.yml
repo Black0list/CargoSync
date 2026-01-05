@@ -50,6 +50,8 @@ services:
       KC_METRICS_ENABLED: "true"
       KC_HOSTNAME_STRICT: "false"
       KC_HTTP_ENABLED: "true"
+    env_file:
+      - .env
     ports:
       - "8080:8080"
     depends_on:

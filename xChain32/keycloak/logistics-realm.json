@@ -69,8 +69,8 @@
             "providerId": "google",
             "enabled": true,
             "config": {
-                "clientId": "YOUR_GOOGLE_CLIENT_ID",
-                "clientSecret": "YOUR_GOOGLE_CLIENT_SECRET"
+                "clientId": "${GOOGLE_CLIENT_ID}",
+                "clientSecret": "${GOOGLE_CLIENT_SECRET}"
             }
         }
     ]
