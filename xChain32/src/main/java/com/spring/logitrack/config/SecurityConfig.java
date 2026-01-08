@@ -24,8 +24,6 @@ import org.springframework.security.web.authentication.UsernamePasswordAuthentic
 public class SecurityConfig {
 
     private final JwtAuthenticationFilter jwtAuthenticationFilter;
-    private final UserDetailsService userDetailsService;
-    private final PasswordEncoder passwordEncoder;
 
     @Bean
     public AuthenticationManager authenticationManager(AuthenticationConfiguration authenticationConfiguration) throws Exception {
@@ -37,7 +35,6 @@ public class SecurityConfig {
         http
                 .csrf(AbstractHttpConfigurer::disable)
                 .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
-
                 .authorizeHttpRequests(auth -> auth
 
                         // PUBLIC ENDPOINTS
@@ -74,6 +71,10 @@ public class SecurityConfig {
 
                         // SIMPLE ORDERS – MANAGER + ADMIN
                         .requestMatchers("/api/simpleorders/**")
+                        .hasAnyRole("WAREHOUSE_MANAGER", "ADMIN")
+
+                        // CATEGORIES – MANAGER + ADMIN
+                        .requestMatchers("/api/categories/**")
                         .hasAnyRole("WAREHOUSE_MANAGER", "ADMIN")
 
                         // SALES ORDERS – CLIENT + MANAGER + ADMIN

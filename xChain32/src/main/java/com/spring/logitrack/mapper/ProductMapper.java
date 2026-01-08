@@ -10,12 +10,13 @@ import org.springframework.web.multipart.MultipartFile;
 import java.util.List;
 import java.util.stream.Collectors;
 
-@Mapper(componentModel = "spring")
+@Mapper(componentModel = "spring", uses = {CategoryMapper.class})
 public interface ProductMapper {
 
     ProductMapper INSTANCE = Mappers.getMapper(ProductMapper.class);
 
     @Mapping(target = "imageUrls", source = "imageUrls", qualifiedByName = "mapMultipartFiles")
+    @Mapping(target = "category", ignore = true)
     Product toEntity(ProductCreateDTO dto);
 
     ProductResponseDTO toResponse(Product product);
@@ -26,6 +27,7 @@ public interface ProductMapper {
     @Mapping(target = "sku", conditionExpression = "java(isNotBlank(dto.getSku()))")
     @Mapping(target = "unit", conditionExpression = "java(isNotBlank(dto.getUnit()))")
     @Mapping(target = "imageUrls", source = "imageUrls", qualifiedByName = "mapMultipartFiles")
+    @Mapping(target = "category", ignore = true)
     void patch(@MappingTarget Product product, ProductCreateDTO dto);
 
     default boolean isNotBlank(String value) {

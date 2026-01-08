@@ -3,6 +3,7 @@
 ## Table of Contents
 
 - [Authentication](#authentication)
+- [Categories](#categories)
 - [Products](#products)
 - [Inventory](#inventory)
 - [Sales Orders](#sales-orders)
@@ -76,12 +77,148 @@ POST /api/auth/register
 }
 ```
 
+## Categories
+
+### Get All Categories
+
+```http
+GET /api/categories?page=0&size=10
+```
+
+**Response:**
+
+```json
+{
+  "content": [
+    {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronic items"
+    }
+  ],
+  "pageable": {
+    "pageNumber": 0,
+    "pageSize": 10
+  },
+  "totalElements": 1,
+  "totalPages": 1
+}
+```
+
+### Get Category by ID
+
+```http
+GET /api/categories/{id}
+```
+
+**Response:**
+
+```json
+{
+  "id": 1,
+  "name": "Electronics",
+  "description": "Electronic items"
+}
+```
+
+### Create Category
+
+```http
+POST /api/categories
+```
+
+**Request Body:**
+
+```json
+{
+  "name": "Electronics",
+  "description": "Electronic items"
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": 1,
+  "name": "Electronics",
+  "description": "Electronic items"
+}
+```
+
+### Update Category
+
+```http
+PUT /api/categories/{id}
+```
+
+**Request Body:**
+
+```json
+{
+  "name": "Updated Electronics",
+  "description": "Updated description"
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": 1,
+  "name": "Updated Electronics",
+  "description": "Updated description"
+}
+```
+
+### Delete Category
+
+```http
+DELETE /api/categories/{id}
+```
+
+**Response:**
+
+`204 No Content`
+
 ## Products
 
 ### Get All Products
 
 ```http
-GET /api/products
+GET /api/products?page=0&size=10
+```
+
+**Response:**
+
+```json
+{
+  "content": [
+    {
+      "id": 1,
+      "sku": "SKU123",
+      "name": "Product Name",
+      "description": "Product Description",
+      "price": 99.99,
+      "unit": "kg",
+      "imageUrls": [
+        "image_url_1"
+      ],
+      "active": true,
+      "category": {
+        "id": 1,
+        "name": "Electronics",
+        "description": "Electronic items"
+      }
+    }
+  ],
+  "pageable": {
+    "pageNumber": 0,
+    "pageSize": 10
+  },
+  "totalElements": 1,
+  "totalPages": 1
+}
 ```
 
 ### Get Product by ID
@@ -90,20 +227,65 @@ GET /api/products
 GET /api/products/{id}
 ```
 
+**Response:**
+
+```json
+{
+  "id": 1,
+  "sku": "SKU123",
+  "name": "Product Name",
+  "description": "Product Description",
+  "price": 99.99,
+  "unit": "kg",
+  "imageUrls": [
+    "image_url_1"
+  ],
+  "active": true,
+  "category": {
+    "id": 1,
+    "name": "Electronics",
+    "description": "Electronic items"
+  }
+}
+```
+
 ### Create Product
 
 ```http
 POST /api/products
 ```
 
-**Request Body:**
+**Request Body (Multipart/form-data):**
+
+- `name`: string
+- `description`: string
+- `sku`: string
+- `price`: number
+- `warehouseId`: number
+- `categoryId`: number
+- `unit`: string
+- `active`: boolean
+- `imageUrls`: file[]
+
+**Response:**
 
 ```json
 {
-  "name": "string",
-  "description": "string",
-  "price": "number",
-  "category": "string"
+  "id": 1,
+  "sku": "SKU123",
+  "name": "Product Name",
+  "description": "Product Description",
+  "price": 99.99,
+  "unit": "kg",
+  "imageUrls": [
+    "image_url_1"
+  ],
+  "active": true,
+  "category": {
+    "id": 1,
+    "name": "Electronics",
+    "description": "Electronic items"
+  }
 }
 ```
 
@@ -111,6 +293,41 @@ POST /api/products
 
 ```http
 PUT /api/products/{id}
+```
+
+**Request Body:**
+
+```json
+{
+  "name": "Updated Product",
+  "description": "Updated Description",
+  "sku": "SKU123",
+  "price": 109.99,
+  "warehouseId": 1,
+  "categoryId": 1,
+  "unit": "kg",
+  "active": true
+}
+```
+
+**Response:**
+
+```json
+{
+  "id": 1,
+  "sku": "SKU123",
+  "name": "Updated Product",
+  "description": "Updated Description",
+  "price": 109.99,
+  "unit": "kg",
+  "imageUrls": [],
+  "active": true,
+  "category": {
+    "id": 1,
+    "name": "Electronics",
+    "description": "Electronic items"
+  }
+}
 ```
 
 ### Delete Product

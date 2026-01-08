@@ -21,4 +21,5 @@ public class ProductResponseDTO implements Serializable {
     private String unit;
     private List<String> imageUrls;
     private boolean active;
+    private com.spring.logitrack.dto.category.CategoryResponseDTO category;
 }

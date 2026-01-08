@@ -25,9 +25,9 @@ public class ProductController {
     }
     
     @GetMapping
-    public ResponseEntity<?> list() {
+    public ResponseEntity<?> list(@org.springframework.data.web.PageableDefault(size = 10) org.springframework.data.domain.Pageable pageable) {
         try {
-            List<ProductResponseDTO> products = service.list();
+            org.springframework.data.domain.Page<ProductResponseDTO> products = service.list(pageable);
             return ResponseEntity.ok(products);
         } catch (Exception e) {
             return ResponseEntity

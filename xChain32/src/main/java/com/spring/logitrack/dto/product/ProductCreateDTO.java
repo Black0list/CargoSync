@@ -31,6 +31,9 @@ public class ProductCreateDTO {
     @NotNull
     private Long warehouseId;
 
+    @NotNull
+    private Long categoryId;
+
     @NotBlank
     private String unit;
 

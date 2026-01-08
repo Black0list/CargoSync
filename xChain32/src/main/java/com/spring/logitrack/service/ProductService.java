@@ -35,6 +35,8 @@ public class ProductService {
     private final InventoryRepository inventoryRepo;
     private final SalesOrderLineRepository lineRepository;
     private final S3Service s3Service;
+    private final com.spring.logitrack.repository.CategoryRepository categoryRepository;
+
     @Autowired
     public ProductService(
             ProductRepository repo,
@@ -42,7 +44,8 @@ public class ProductService {
             InventoryService inventoryService,
             SalesOrderLineRepository salesOrderLineRepository,
             S3Service s3Service,
-            InventoryRepository inventoryRepo
+            InventoryRepository inventoryRepo,
+            com.spring.logitrack.repository.CategoryRepository categoryRepository
     ) {
         this.repo = repo;
         this.mapper = mapper;
@@ -50,13 +53,13 @@ public class ProductService {
         this.lineRepository = salesOrderLineRepository;
         this.s3Service = s3Service;
         this.inventoryRepo = inventoryRepo;
+        this.categoryRepository = categoryRepository;
     }
 
 
-    public List<ProductResponseDTO> list() {
-        return repo.findAll().stream()
-                .map(mapper::toResponse)
-                .collect(Collectors.toList());
+    public org.springframework.data.domain.Page<ProductResponseDTO> list(org.springframework.data.domain.Pageable pageable) {
+        return repo.findAll(pageable)
+                .map(mapper::toResponse);
     }
 
     @Cacheable(value = "products", key = "#id")
@@ -83,6 +86,12 @@ public class ProductService {
 
             Product product = mapper.toEntity(dto);
             product.setImageUrls(urls);
+            
+            if (dto.getCategoryId() != null) {
+                com.spring.logitrack.entity.Category category = categoryRepository.findById(dto.getCategoryId())
+                        .orElseThrow(() -> new ResourceNotFoundException("Category not found with id: " + dto.getCategoryId()));
+                product.setCategory(category);
+            }
 
             Product saved = repo.save(product);
 
@@ -125,6 +134,13 @@ public class ProductService {
 
 
             mapper.patch(product, dto);
+            
+            if (dto.getCategoryId() != null) {
+                 com.spring.logitrack.entity.Category category = categoryRepository.findById(dto.getCategoryId())
+                        .orElseThrow(() -> new ResourceNotFoundException("Category not found with id: " + dto.getCategoryId()));
+                product.setCategory(category);
+            }
+
             return mapper.toResponse(repo.save(product));
         } catch (DataIntegrityViolationException e) {
             if (e.getMessage().contains("products_sku_key")) {
